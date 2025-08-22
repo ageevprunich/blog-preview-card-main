@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+}
+
+.container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 100vh;
+  background-color: hsl(47, 88%, 63%);
+}
+
+.card {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  border: solid 1px hsl(0, 0%, 7%);
+  width: 400px;
+  -webkit-box-shadow: 10px 10px 0px rgb(0, 0, 0);
+          box-shadow: 10px 10px 0px rgb(0, 0, 0);
+  padding: 20px;
+  display: block;
+}
+
+.card__img {
+  width: 350px;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.card__plate {
+  display: inline-block;
+  background-color: hsl(47, 88%, 63%);
+  color: hsl(0, 0%, 7%);
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.card__date {
+  color: hsl(0, 0%, 7%);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.card__title {
+  font-size: 24px;
+  color: hsl(0, 0%, 7%);
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.card__text {
+  font-size: 16px;
+  color: hsl(0, 0%, 42%);
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.author {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 15px;
+}
+
+.author__img {
+  width: 30px;
+  border-radius: 50%;
+}
+
+.author__name {
+  font-size: 14px;
+  color: hsl(0, 0%, 7%);
+  font-weight: 700;
+}/*# sourceMappingURL=main.css.map */
